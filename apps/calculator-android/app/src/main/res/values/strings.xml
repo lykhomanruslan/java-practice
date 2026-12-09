@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Week8Calculator</string>
+    <string name="first_number_hint">Enter first number</string>
+    <string name="second_number_hint">Enter second number</string>
+    <string name="button_plus">+</string>
+    <string name="button_minus">-</string>
+    <string name="button_multiply">×</string>
+    <string name="button_divide">÷</string>
+    <string name="result_default">Result will appear here</string>
+    <string name="result_prefix">Result: </string>
+    <string name="error_empty_fields">Please enter both numbers.</string>
+    <string name="error_invalid_number">Please enter valid whole numbers.</string>
+    <string name="error_division_by_zero">Cannot divide by zero.</string>
+    <string name="error_unknown_operation">Unknown operation.</string>
+</resources>
